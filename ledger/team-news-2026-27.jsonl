@@ -981,3 +981,5 @@
 {"captured_at":"2026-12-09T01:54:49Z","chance_next":100,"chance_this":null,"id":33,"name":"Mings","news":"","news_added":"2026-12-06T10:00:05.141137Z","next_gw":15,"pos":2,"schema":1,"status":"a","team":"Aston Villa"}
 {"captured_at":"2026-12-09T01:54:49Z","chance_next":100,"chance_this":100,"id":418,"name":"Maguire","news":"","news_added":"2026-12-05T19:00:06.023910Z","next_gw":15,"pos":2,"schema":1,"status":"a","team":"Man Utd"}
 {"captured_at":"2026-12-09T01:54:49Z","chance_next":100,"chance_this":100,"id":423,"name":"Shaw","news":"","news_added":"2026-12-05T22:30:06.051830Z","next_gw":15,"pos":2,"schema":1,"status":"a","team":"Man Utd"}
+{"captured_at":"2026-12-09T21:12:34Z","chance_next":100,"chance_this":100,"id":357,"name":"Frimpong","news":"","news_added":"2026-12-05T12:30:05.588486Z","next_gw":15,"pos":2,"schema":1,"status":"a","team":"Liverpool"}
+{"captured_at":"2026-12-09T21:12:34Z","chance_next":100,"chance_this":0,"id":367,"name":"Gakpo","news":"","news_added":"2026-11-22T16:30:05.520808Z","next_gw":15,"pos":3,"schema":1,"status":"a","team":"Liverpool"}
